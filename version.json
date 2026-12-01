@@ -1,0 +1,20 @@
+{
+  "policy": {
+    "schema": 1,
+    "product": "DEXIFY Studio",
+    "latest_version": "4.4.5",
+    "minimum_version": "4.4.5",
+    "force_update": true,
+    "maintenance_mode": false,
+    "download_url": "https://github.com/dexifydev-lang/DEXIFY-Updates/releases/download/v4.4.5/DEXIFY-Studio-4.4.5.exe",
+    "sha256": "eba59fb3725228f156f127580aaf836f7e3d341cef6202fda8e19323a38196c1",
+    "size_bytes": 18448088,
+    "issued_at": 1796169432,
+    "message": "A new DEXIFY update is available.",
+    "changelog": [
+      "Redesigned Owner Release Center",
+      "Responsive layout and always-visible release actions"
+    ]
+  },
+  "signature": "onXG2jYWPjk8uuhanq749HviEQYHU02GEzhVf9Xpx9j+2LTM9JSwzAdDMxeaIVgMpwuXGbWN1YoVUSyeie/fAw=="
+}
