@@ -1,0 +1,20 @@
+{
+  "policy": {
+    "schema": 1,
+    "product": "DEXIFY Studio",
+    "latest_version": "4.4.8",
+    "minimum_version": "4.4.8",
+    "force_update": false,
+    "maintenance_mode": false,
+    "download_url": "https://github.com/BagBoySlams/DEXIFY-Updates/releases/download/v4.4.8/DEXIFY-Studio-4.4.8.exe",
+    "sha256": "3921b31215715ac575ad597d79e290ab8e0a7c9788263d27d75d3167f801e178",
+    "size_bytes": 18451234,
+    "issued_at": 1796186045,
+    "message": "A new DEXIFY update is available.",
+    "changelog": [
+      "Redesigned Owner Release Center",
+      "Responsive layout and always-visible release actions"
+    ]
+  },
+  "signature": "3hT/KfMGWijaOWQLTbDJfv/1Xq+BMxlS7h3d04HBRoaD/e1Snxkw/kqyyTt77t40ewyyeUvkSF8p8xYYtTaMCA=="
+}
